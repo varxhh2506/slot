@@ -32,10 +32,8 @@ slot.html
 <html>
 <head>
     <title>Slot Time Table</title>
- 
 </head>
-
-
+<body align="center">
 <img src="logo.png" height="100" width="540" >
 
 <h1>SLOT TIME TABLE - VARSHIKA T(26019047)</h1>
@@ -51,7 +49,6 @@ slot.html
     <th>Friday</th>
     <th>Saturday</th>
 </tr>
-
 <tr bgcolor="blue">
     <th bgcolor="lightblue">8-10</th>
     <td>CDS</td>
@@ -82,7 +79,6 @@ slot.html
     <td>English</td>
     <td colspan="2" align="center">FREE SLOT</td>
 </tr>
-
 <tr bgcolor="brown">
     <th bgcolor="lightblue">3-5</th>
     <td>EDM</td>
@@ -94,10 +90,7 @@ slot.html
 </tr>
 
 </table>
-
 <br><br>
-
-
 
 <table align="center" style="text-align:center;" border="3" cellpadding="10" cellspacing="2">
 
@@ -106,57 +99,45 @@ slot.html
     <th>Subject Code</th>
     <th>Subject Name</th>
 </tr>
-
 <tr bgcolor="Cyan">
     <td>1</td>
     <td>19EY708</td>
     <td>Career Development Skills(CDS)</td>
 </tr>
-
 <tr bgcolor="Cyan">
     <td>2</td>
     <td>19AI301</td>
     <td>Python Programming</td>
 </tr>
-
 <tr bgcolor="Cyan">
     <td>3</td>
     <td>19AI414</td>
     <td>Fundamentals of Web Application Development(FWAD)</td>
 </tr>
-
 <tr bgcolor="Cyan">
     <td>4</td>
     <td>19MA201</td>
     <td>Calculus and Matrix Algebra</td>
 </tr>
-
 <tr bgcolor="Cyan">
     <td>5</td>
     <td>19EN101</td>
     <td>Communicative English(CE)</td>
 </tr>
-
 <tr bgcolor="Cyan">
     <td>6</td>
     <td>19EE305</td>
     <td>Basic Electrical,Electronics and Measurement Engineering(BEEE)</td>
 </tr>
-
 <tr bgcolor="Cyan">
     <td>7</td>
     <td>19AI302</td>
     <td>Engineering Design and Modelling(EDM)</td>
 </tr>
-
 </table>
-
-
-
 </body>
 </html>
 ```
-
 ## OUTPUT
 
 ![alt text](image.png)
