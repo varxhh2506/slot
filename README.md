@@ -140,7 +140,7 @@ slot.html
 ```
 ## OUTPUT
 
-![alt text](image.png)
+![alt text](<Screenshot (31).png>)
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
